@@ -84,7 +84,7 @@ servers. Without a CA the built-in Mozilla CA bundle is used, which covers publi
 Used by `ftp` (FTPS) and `s3_client` in
 [esphome-storage-drivers](https://github.com/p1ngb4ck/esphome-storage-drivers).
 
-Base: ESPHome `dev` at `a5a75738ad`.
+Base: ESPHome `dev` at `994a87176f`.
 
 ## Examples
 
@@ -142,7 +142,7 @@ Assistant and HTTP servers.
 
 ## Branches
 
-One branch per change; `main` contains every branch. Base: ESPHome `dev` at `a5a75738ad`.
+One branch per change; `main` contains every branch. Base: ESPHome `dev` at `994a87176f`.
 
 - `pr/cert-store`: `cert_store`: CA, client certificate and key per TLS client - embedded, from a storage, or by name
   from a folder, Home Assistant or HTTP sources; the CA bundle as fallback; chips ESP32, ESP32-S2, ESP32-S3,
