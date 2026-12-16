@@ -54,7 +54,7 @@ to the YAML, built in) or `ca: home-ca` (looked up as `/sdcard/certs/home-ca` on
 
 ## Catalog
 Components (folder on `main` - options):
-- [`cert_store`](https://github.com/p1ngb4ck/esphome-cert-store/tree/main/esphome/components/cert_store) -
+- [`cert_store`](https://github.com/p1ngb4ck/esphome-cert-store/tree/main/components/cert_store) -
   [cert_store][o-cs], [TLS options of a client][o-tls], [examples][o-ex]
 
 Branches:
@@ -169,7 +169,7 @@ Everyone this project builds on: [ATTRIBUTIONS.md](https://github.com/p1ngb4ck/e
 
 ## Branch structure
 
-Each `pr/` branch holds one part of this topic on top of upstream and says in its `BRANCH.md` what it is based on.
+Every branch holds only this topic's components in `components/` (for `external_components`); the ESPHome core and every other component come from the installed ESPHome or from the topic repos named above. Each `pr/` branch holds one part of this topic and says in its `BRANCH.md` what it is based on.
 `main` holds all of them.
 
 - `pr/cert-store`: `pr/esp32-cert-bundle-sha512` of p1ngb4ck/esphome-esp32-platform, `pr/storage` of
